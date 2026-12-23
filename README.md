@@ -1,0 +1,2 @@
+# Gobot
+Simple Whatsapp bot
